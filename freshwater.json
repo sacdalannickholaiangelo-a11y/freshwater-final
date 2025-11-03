@@ -1,0 +1,43 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [120.8578491, 14.8878891, 0] },
+      "properties": {
+        "name": "Angat River System",
+        "description": "Barangay San Lorenzo (Hilltop), Norzagaray, Bulacan",
+        "image": "https://drive.google.com/uc?id=1ooxQLBhJRkRsUwh5oDxW_Npp5DRyo6xz",
+        "styleUrl": "#__managed_style_0112CA0F6B3B60FA3C98",
+        "fill-opacity": 0.25,
+        "fill": "#ffffff",
+        "stroke-opacity": 1,
+        "stroke": "#fbc02d",
+        "stroke-width": 3.2,
+        "icon-offset": [64, 128],
+        "icon-offset-units": ["pixels", "insetPixels"],
+        "icon": "https://earth.google.com/earth/document/icon?color=fbc02d&id=2000&scale=4"
+      },
+      "id": "053B8288483B60CF7C81"
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [121.1479568, 14.8747827, 0] },
+      "properties": {
+        "name": "Ipo Dam",
+        "description": "Bigte–Ipo Dam Road, San Jose River, San Jose del Monte City, Bulacan",
+        "image": "https://drive.google.com/uc?id=1DQN3eRXXnG2NX8fNDj2NtvjhCn-Exewm",
+        "styleUrl": "#__managed_style_0112CA0F6B3B60FA3C98",
+        "fill-opacity": 0.25,
+        "fill": "#ffffff",
+        "stroke-opacity": 1,
+        "stroke": "#fbc02d",
+        "stroke-width": 3.2,
+        "icon-offset": [64, 128],
+        "icon-offset-units": ["pixels", "insetPixels"],
+        "icon": "https://earth.google.com/earth/document/icon?color=fbc02d&id=2000&scale=4"
+      },
+      "id": "00EEC1BF053B60CFAA2F"
+    }
+  ]
+}
